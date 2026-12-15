@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "NOVAID Logo Transparent 1.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "NOVAID Logo Transparent 2.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "NOVAID Logo Transparent 3.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
